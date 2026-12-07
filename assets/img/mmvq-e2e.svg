@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410" font-size="12" data-theme="dark"><style>text:not([fill]){fill:#f2f2f2}</style>
+<rect width="720" height="410" fill="#1f1f1f"></rect>
+<text x="240" y="20" style="font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 13px" fill="#ffffff">Token generation change, PR vs master (tg128, RTX 3060)</text>
+<line x1="286.7" y1="364" x2="286.7" y2="368" stroke="#c6c6c6" stroke-width="0.8"></line>
+<text x="286.7" y="381" text-anchor="middle" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">0</text>
+<line x1="403.3" y1="364" x2="403.3" y2="368" stroke="#c6c6c6" stroke-width="0.8"></line>
+<text x="403.3" y="381" text-anchor="middle" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">5</text>
+<line x1="520.0" y1="364" x2="520.0" y2="368" stroke="#c6c6c6" stroke-width="0.8"></line>
+<text x="520.0" y="381" text-anchor="middle" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">10</text>
+<line x1="636.7" y1="364" x2="636.7" y2="368" stroke="#c6c6c6" stroke-width="0.8"></line>
+<text x="636.7" y="381" text-anchor="middle" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">15</text>
+<rect x="286.7" y="39" width="317.3" height="20" fill="#5c9ff0"></rect>
+<text x="232" y="54.0" text-anchor="end" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">Gemma 3 12B IQ1_S</text>
+<text x="609.0" y="54.0" text-anchor="start" style="font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px" fill="#ffffff">+13.6%</text>
+<rect x="286.7" y="69" width="305.7" height="20" fill="#5c9ff0"></rect>
+<text x="232" y="84.0" text-anchor="end" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">Qwen2.5 7B IQ1_S</text>
+<text x="597.3" y="84.0" text-anchor="start" style="font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px" fill="#ffffff">+13.1%</text>
+<rect x="286.7" y="99" width="291.7" height="20" fill="#5c9ff0"></rect>
+<text x="232" y="114.0" text-anchor="end" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">Gemma 3 12B Q3_K_M</text>
+<text x="583.3" y="114.0" text-anchor="start" style="font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px" fill="#ffffff">+12.5%</text>
+<rect x="286.7" y="129" width="86.3" height="20" fill="#5c9ff0"></rect>
+<text x="232" y="144.0" text-anchor="end" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">Qwen2.5 7B IQ4_XS</text>
+<text x="378.0" y="144.0" text-anchor="start" style="font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px" fill="#ffffff">+3.7%</text>
+<rect x="286.7" y="159" width="72.3" height="20" fill="#5c9ff0"></rect>
+<text x="232" y="174.0" text-anchor="end" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">Qwen2.5 14B IQ4_XS</text>
+<text x="364.0" y="174.0" text-anchor="start" style="font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px" fill="#ffffff">+3.1%</text>
+<rect x="286.7" y="189" width="1.0" height="20" fill="#5c9ff0"></rect>
+<text x="232" y="204.0" text-anchor="end" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">Gemma 3 12B Q4_K_M</text>
+<text x="291.7" y="204.0" text-anchor="start" style="font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px" fill="#ffffff">0.0%</text>
+<rect x="286.7" y="219" width="60.7" height="20" fill="#8f8f8f"></rect>
+<text x="232" y="234.0" text-anchor="end" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">OLMoE 1B-7B Q4_K_M (control)</text>
+<text x="352.3" y="234.0" text-anchor="start" style="font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px" fill="#ffffff">+2.6%</text>
+<rect x="286.7" y="249" width="28.0" height="20" fill="#8f8f8f"></rect>
+<text x="232" y="264.0" text-anchor="end" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">Llama 3.1 8B Q4_K_M (control)</text>
+<text x="319.7" y="264.0" text-anchor="start" style="font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px" fill="#ffffff">+1.2%</text>
+<rect x="286.7" y="279" width="9.3" height="20" fill="#8f8f8f"></rect>
+<text x="232" y="294.0" text-anchor="end" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">Qwen2.5 7B Q4_K_M (control)</text>
+<text x="301.0" y="294.0" text-anchor="start" style="font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px" fill="#ffffff">+0.4%</text>
+<rect x="284.3" y="309" width="2.3" height="20" fill="#8f8f8f"></rect>
+<text x="232" y="324.0" text-anchor="end" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">Llama 3.1 8B IQ4_XS (control)</text>
+<text x="279.3" y="324.0" text-anchor="end" style="font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px" fill="#ffffff">-0.1%</text>
+<rect x="282.0" y="339" width="4.7" height="20" fill="#8f8f8f"></rect>
+<text x="232" y="354.0" text-anchor="end" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">Qwen3 4B Q4_K_M (control)</text>
+<text x="277.0" y="354.0" text-anchor="end" style="font-family: 'DejaVu Sans', Arial, sans-serif; font-size: 11px" fill="#ffffff">-0.2%</text>
+<line x1="240" y1="34" x2="240" y2="364" stroke="#8a8a8a" stroke-width="0.8"></line>
+<line x1="240" y1="364" x2="660" y2="364" stroke="#8a8a8a" stroke-width="0.8"></line>
+<line x1="286.7" y1="34" x2="286.7" y2="364" stroke="#c6c6c6" stroke-width="0.8"></line>
+<text x="450.0" y="402" text-anchor="middle" style="font-family: 'DejaVu Sans', Arial, sans-serif" fill="#f2f2f2">tg128 change, % (blue: has affected shapes; grey: control)</text>
+</svg>

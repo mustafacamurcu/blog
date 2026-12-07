@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="12" data-theme="dark"><style>text:not([fill]){fill:#f2f2f2}</style>
+<rect width="720" height="300" fill="#1f1f1f"></rect>
+<text x="20" y="24" font-size="13" fill="#f2f2f2">Where a tick goes at 16,000 agents, food spread out</text>
+<text x="20" y="70" fill="#f2f2f2" font-weight="bold">First version</text>
+<text x="20" y="85" fill="#c6c6c6" font-size="11">110 ticks/s, 9.1 ms</text>
+<rect x="150.0" y="54" width="465.4" height="36" fill="#c53030"></rect>
+<text x="382.7" y="76" text-anchor="middle" fill="#fff" font-size="11">7,721 µs</text>
+<rect x="615.4" y="54" width="28.4" height="36" fill="#5c9ff0"></rect>
+<rect x="643.8" y="54" width="35.9" height="36" fill="#a07ee6"></rect>
+<rect x="679.7" y="54" width="1.0" height="36" fill="#d69e2e"></rect>
+<rect x="680.7" y="54" width="19.3" height="36" fill="#cbd5e0"></rect>
+<text x="20" y="128" fill="#f2f2f2" font-weight="bold">Last version</text>
+<text x="20" y="143" fill="#c6c6c6" font-size="11">4,149 ticks/s, 241 µs</text>
+<rect x="150.0" y="112" width="1.8" height="36" fill="#c53030"></rect>
+<rect x="151.8" y="112" width="7.0" height="36" fill="#5c9ff0"></rect>
+<rect x="158.8" y="112" width="2.6" height="36" fill="#a07ee6"></rect>
+<rect x="161.4" y="112" width="1.7" height="36" fill="#38a169"></rect>
+<rect x="163.1" y="112" width="1.1" height="36" fill="#d69e2e"></rect>
+<rect x="164.2" y="112" width="0.3" height="36" fill="#cbd5e0"></rect>
+<path d="M150,148 L150,176 M164.5,148 L700,176" stroke="#a0aec0" stroke-dasharray="3 3" fill="none"></path>
+<text x="20" y="192" fill="#f2f2f2" font-weight="bold">Last version, zoomed</text>
+<text x="20" y="207" fill="#c6c6c6" font-size="11">same bar at 36× the scale</text>
+<rect x="150.0" y="176" width="65.4" height="36" fill="#c53030"></rect>
+<text x="182.7" y="198" text-anchor="middle" fill="#fff" font-size="11">30 µs</text>
+<rect x="215.4" y="176" width="256.8" height="36" fill="#5c9ff0"></rect>
+<text x="343.8" y="198" text-anchor="middle" fill="#fff" font-size="11">117 µs</text>
+<rect x="472.2" y="176" width="94.6" height="36" fill="#a07ee6"></rect>
+<text x="519.5" y="198" text-anchor="middle" fill="#fff" font-size="11">43 µs</text>
+<rect x="566.8" y="176" width="60.8" height="36" fill="#38a169"></rect>
+<text x="597.2" y="198" text-anchor="middle" fill="#fff" font-size="11">28 µs</text>
+<rect x="627.6" y="176" width="40.6" height="36" fill="#d69e2e"></rect>
+<rect x="668.2" y="176" width="12.0" height="36" fill="#cbd5e0"></rect>
+<rect x="20" y="246" width="12" height="12" fill="#c53030"></rect><text x="38" y="257" fill="#f2f2f2">births and deaths</text>
+<rect x="179" y="246" width="12" height="12" fill="#5c9ff0"></rect><text x="197" y="257" fill="#f2f2f2">sense</text>
+<rect x="254" y="246" width="12" height="12" fill="#a07ee6"></rect><text x="272" y="257" fill="#f2f2f2">think</text>
+<rect x="329" y="246" width="12" height="12" fill="#38a169"></rect><text x="347" y="257" fill="#f2f2f2">grid</text>
+<rect x="397" y="246" width="12" height="12" fill="#d69e2e"></rect><text x="415" y="257" fill="#f2f2f2">food, scent, stats</text>
+<rect x="563" y="246" width="12" height="12" fill="#cbd5e0"></rect><text x="581" y="257" fill="#f2f2f2">between kernels</text>
+</svg>

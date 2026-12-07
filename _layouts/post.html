@@ -1,0 +1,65 @@
+---
+layout: default
+---
+{%- assign words = content | strip_html | number_of_words -%}
+{%- assign minutes = words | divided_by: 200 | plus: 1 -%}
+<div class="post-grid">
+  <aside class="toc" aria-label="On this page" hidden>
+    <h2>On this page</h2>
+    <ul id="toc-list"></ul>
+  </aside>
+
+  <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+    <header class="post-header">
+      <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+      <p class="post-meta">
+        <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%-d %b %Y" }}</time>
+        · {{ minutes }} min read
+      </p>
+    </header>
+
+    <div class="post-content e-content" itemprop="articleBody">
+      {{ content }}
+    </div>
+
+    <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+  </article>
+</div>
+
+{%- if site.posts.size > 1 %}
+<section class="recent-posts" aria-label="Recent posts">
+  <h2>Recent posts</h2>
+  {% include post-cards.html limit=3 exclude=page.url %}
+</section>
+{%- endif %}
+
+<script>
+  // "On this page": h2 sections with their h3s nested; the appendix (h2.appendix-start)
+  // sits below a divider. Highlights the section in view.
+  (function () {
+    var heads = document.querySelectorAll('.post-content > h2[id], .post-content > h3[id]');
+    if (heads.length < 2) return;
+    var list = document.getElementById('toc-list'), links = [], sub = null;
+    heads.forEach(function (h) {
+      var li = document.createElement('li'), a = document.createElement('a');
+      a.href = '#' + h.id; a.textContent = h.textContent;
+      li.appendChild(a); links.push([h, a]);
+      if (h.tagName === 'H2') {
+        if (h.classList.contains('appendix-start')) li.className = 'toc-appendix';
+        list.appendChild(li); sub = null; li._parent = true; list._last = li;
+      } else {
+        if (!sub) { sub = document.createElement('ul'); (list._last || list).appendChild(sub); }
+        sub.appendChild(li);
+      }
+    });
+    document.querySelector('.toc').hidden = false;
+    if (!('IntersectionObserver' in window)) return;
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        links.forEach(function (l) { l[1].classList.toggle('current', l[0] === e.target); });
+      });
+    }, { rootMargin: '0px 0px -70% 0px' });
+    links.forEach(function (l) { obs.observe(l[0]); });
+  })();
+</script>

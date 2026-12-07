@@ -1,0 +1,7 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+Gemfile.lock
+_old_gpu_life/
+_scripts/
+assets/img/life*

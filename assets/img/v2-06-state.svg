@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 358" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="12" data-theme="dark"><style>text:not([fill]){fill:#f2f2f2}</style>
+<rect width="720" height="358" fill="#1f1f1f"></rect>
+<text x="20" y="24" font-size="13" fill="#f2f2f2">GPU time per kernel, µs, 16,000 agents (spread)</text>
+<rect x="130" y="34" width="12" height="12" fill="#a0aec0"></rect><text x="148" y="45" fill="#f2f2f2">state words loaded by every thread</text>
+<rect x="471" y="34" width="12" height="12" fill="#5c9ff0"></rect><text x="489" y="45" fill="#f2f2f2">once per workgroup</text>
+<text x="120" y="71" text-anchor="end" fill="#f2f2f2">countAgents</text>
+<rect x="130" y="56" width="52.3" height="11" fill="#a0aec0"></rect>
+<text x="187.3" y="66" fill="#f2f2f2" font-size="11">15.4</text>
+<rect x="130" y="69" width="27.9" height="11" fill="#5c9ff0"></rect>
+<text x="162.9" y="79" fill="#f2f2f2" font-size="11">8.2</text>
+<text x="120" y="105" text-anchor="end" fill="#f2f2f2">scatterAgents</text>
+<rect x="130" y="90" width="52.3" height="11" fill="#a0aec0"></rect>
+<text x="187.3" y="100" fill="#f2f2f2" font-size="11">15.4</text>
+<rect x="130" y="103" width="24.4" height="11" fill="#5c9ff0"></rect>
+<text x="159.4" y="113" fill="#f2f2f2" font-size="11">7.2</text>
+<text x="120" y="139" text-anchor="end" fill="#f2f2f2">eatHist</text>
+<rect x="130" y="124" width="55.8" height="11" fill="#a0aec0"></rect>
+<text x="190.8" y="134" fill="#f2f2f2" font-size="11">16.4</text>
+<rect x="130" y="137" width="27.9" height="11" fill="#5c9ff0"></rect>
+<text x="162.9" y="147" fill="#f2f2f2" font-size="11">8.2</text>
+<text x="120" y="173" text-anchor="end" fill="#f2f2f2">scan</text>
+<rect x="130" y="158" width="62.8" height="11" fill="#a0aec0"></rect>
+<text x="197.8" y="168" fill="#f2f2f2" font-size="11">18.4</text>
+<rect x="130" y="171" width="31.4" height="11" fill="#5c9ff0"></rect>
+<text x="166.4" y="181" fill="#f2f2f2" font-size="11">9.2</text>
+<text x="120" y="207" text-anchor="end" fill="#f2f2f2">reap</text>
+<rect x="130" y="192" width="55.8" height="11" fill="#a0aec0"></rect>
+<text x="190.8" y="202" fill="#f2f2f2" font-size="11">16.4</text>
+<rect x="130" y="205" width="31.4" height="11" fill="#5c9ff0"></rect>
+<text x="166.4" y="215" fill="#f2f2f2" font-size="11">9.2</text>
+<text x="120" y="241" text-anchor="end" fill="#f2f2f2">birth</text>
+<rect x="130" y="226" width="38.4" height="11" fill="#a0aec0"></rect>
+<text x="173.4" y="236" fill="#f2f2f2" font-size="11">11.3</text>
+<rect x="130" y="239" width="34.9" height="11" fill="#5c9ff0"></rect>
+<text x="169.9" y="249" fill="#f2f2f2" font-size="11">10.2</text>
+<text x="120" y="275" text-anchor="end" fill="#f2f2f2">think</text>
+<rect x="130" y="260" width="254.8" height="11" fill="#a0aec0"></rect>
+<text x="389.8" y="270" fill="#f2f2f2" font-size="11">74.8</text>
+<rect x="130" y="273" width="226.8" height="11" fill="#5c9ff0"></rect>
+<text x="361.8" y="283" fill="#f2f2f2" font-size="11">66.6</text>
+<text x="120" y="309" text-anchor="end" fill="#f2f2f2">sense</text>
+<rect x="130" y="294" width="520.0" height="11" fill="#a0aec0"></rect>
+<text x="655.0" y="304" fill="#f2f2f2" font-size="11">152.6</text>
+<rect x="130" y="307" width="488.6" height="11" fill="#5c9ff0"></rect>
+<text x="623.6" y="317" fill="#f2f2f2" font-size="11">143.4</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13" data-theme="dark"><style>text:not([fill]){fill:#f2f2f2}</style>
+<rect width="720" height="400" fill="#1f1f1f"></rect>
+<text x="30" y="42" fill="#f2f2f2" font-weight="bold">Agent order</text>
+<text x="30" y="58" fill="#cbcbcb" font-size="11">4 threads, 4 agents from anywhere: 4 different blocks</text>
+<rect x="30" y="70" width="90" height="90" fill="#5c9ff0" fill-opacity="0.10" stroke="#5c9ff0" stroke-width="1.5"></rect>
+<rect x="152" y="102" width="86" height="86" fill="#e07b3c" fill-opacity="0.10" stroke="#e07b3c" stroke-width="1.5"></rect>
+<rect x="64" y="224" width="82" height="82" fill="#4fb37e" fill-opacity="0.10" stroke="#4fb37e" stroke-width="1.5"></rect>
+<rect x="186" y="196" width="78" height="78" fill="#a07ee6" fill-opacity="0.10" stroke="#a07ee6" stroke-width="1.5"></rect>
+<line x1="30" y1="70" x2="30" y2="310" stroke="#4a4a4a"></line>
+<line x1="30" y1="70" x2="270" y2="70" stroke="#4a4a4a"></line>
+<line x1="60" y1="70" x2="60" y2="310" stroke="#4a4a4a"></line>
+<line x1="30" y1="100" x2="270" y2="100" stroke="#4a4a4a"></line>
+<line x1="90" y1="70" x2="90" y2="310" stroke="#4a4a4a"></line>
+<line x1="30" y1="130" x2="270" y2="130" stroke="#4a4a4a"></line>
+<line x1="120" y1="70" x2="120" y2="310" stroke="#4a4a4a"></line>
+<line x1="30" y1="160" x2="270" y2="160" stroke="#4a4a4a"></line>
+<line x1="150" y1="70" x2="150" y2="310" stroke="#4a4a4a"></line>
+<line x1="30" y1="190" x2="270" y2="190" stroke="#4a4a4a"></line>
+<line x1="180" y1="70" x2="180" y2="310" stroke="#4a4a4a"></line>
+<line x1="30" y1="220" x2="270" y2="220" stroke="#4a4a4a"></line>
+<line x1="210" y1="70" x2="210" y2="310" stroke="#4a4a4a"></line>
+<line x1="30" y1="250" x2="270" y2="250" stroke="#4a4a4a"></line>
+<line x1="240" y1="70" x2="240" y2="310" stroke="#4a4a4a"></line>
+<line x1="30" y1="280" x2="270" y2="280" stroke="#4a4a4a"></line>
+<line x1="270" y1="70" x2="270" y2="310" stroke="#4a4a4a"></line>
+<line x1="30" y1="310" x2="270" y2="310" stroke="#4a4a4a"></line>
+<circle cx="69.0" cy="118.0" r="5" fill="#5c9ff0"></circle>
+<circle cx="201.0" cy="142.0" r="5" fill="#e07b3c"></circle>
+<circle cx="105.0" cy="259.0" r="5" fill="#4fb37e"></circle>
+<circle cx="216.0" cy="241.0" r="5" fill="#a07ee6"></circle>
+<text x="310" y="42" fill="#f2f2f2" font-weight="bold">Cell order</text>
+<text x="310" y="58" fill="#cbcbcb" font-size="11">4 threads, 4 agents from the same cell: one block</text>
+<rect x="400" y="160" width="90" height="90" fill="#5c9ff0" fill-opacity="0.10" stroke="#5c9ff0" stroke-width="1.5"></rect>
+<rect x="402" y="162" width="86" height="86" fill="#e07b3c" fill-opacity="0.10" stroke="#e07b3c" stroke-width="1.5"></rect>
+<rect x="404" y="164" width="82" height="82" fill="#4fb37e" fill-opacity="0.10" stroke="#4fb37e" stroke-width="1.5"></rect>
+<rect x="406" y="166" width="78" height="78" fill="#a07ee6" fill-opacity="0.10" stroke="#a07ee6" stroke-width="1.5"></rect>
+<line x1="310" y1="70" x2="310" y2="310" stroke="#4a4a4a"></line>
+<line x1="310" y1="70" x2="550" y2="70" stroke="#4a4a4a"></line>
+<line x1="340" y1="70" x2="340" y2="310" stroke="#4a4a4a"></line>
+<line x1="310" y1="100" x2="550" y2="100" stroke="#4a4a4a"></line>
+<line x1="370" y1="70" x2="370" y2="310" stroke="#4a4a4a"></line>
+<line x1="310" y1="130" x2="550" y2="130" stroke="#4a4a4a"></line>
+<line x1="400" y1="70" x2="400" y2="310" stroke="#4a4a4a"></line>
+<line x1="310" y1="160" x2="550" y2="160" stroke="#4a4a4a"></line>
+<line x1="430" y1="70" x2="430" y2="310" stroke="#4a4a4a"></line>
+<line x1="310" y1="190" x2="550" y2="190" stroke="#4a4a4a"></line>
+<line x1="460" y1="70" x2="460" y2="310" stroke="#4a4a4a"></line>
+<line x1="310" y1="220" x2="550" y2="220" stroke="#4a4a4a"></line>
+<line x1="490" y1="70" x2="490" y2="310" stroke="#4a4a4a"></line>
+<line x1="310" y1="250" x2="550" y2="250" stroke="#4a4a4a"></line>
+<line x1="520" y1="70" x2="520" y2="310" stroke="#4a4a4a"></line>
+<line x1="310" y1="280" x2="550" y2="280" stroke="#4a4a4a"></line>
+<line x1="550" y1="70" x2="550" y2="310" stroke="#4a4a4a"></line>
+<line x1="310" y1="310" x2="550" y2="310" stroke="#4a4a4a"></line>
+<circle cx="436.0" cy="199.0" r="5" fill="#5c9ff0"></circle>
+<circle cx="451.0" cy="196.0" r="5" fill="#e07b3c"></circle>
+<circle cx="442.0" cy="214.0" r="5" fill="#4fb37e"></circle>
+<circle cx="454.0" cy="208.0" r="5" fill="#a07ee6"></circle>
+<text x="30" y="333" fill="#f2f2f2" font-weight="bold">Row spans</text>
+<text x="120" y="333" fill="#cbcbcb" font-size="11">cells (3,4) (4,4) (5,4) are one range of the cell-sorted array: one loop instead of three</text>
+<rect x="30" y="345" width="22" height="18" fill="#343434" stroke="#6c6c6c"></rect>
+<rect x="54" y="345" width="22" height="18" fill="#343434" stroke="#6c6c6c"></rect>
+<text x="53" y="377" text-anchor="middle" fill="#c6c6c6" font-size="10">(2,4)</text>
+<rect x="84" y="345" width="22" height="18" fill="#24344d" stroke="#5c9ff0"></rect>
+<rect x="108" y="345" width="22" height="18" fill="#24344d" stroke="#5c9ff0"></rect>
+<rect x="132" y="345" width="22" height="18" fill="#24344d" stroke="#5c9ff0"></rect>
+<text x="119" y="377" text-anchor="middle" fill="#c6c6c6" font-size="10">(3,4)</text>
+<rect x="162" y="345" width="22" height="18" fill="#24344d" stroke="#5c9ff0"></rect>
+<rect x="186" y="345" width="22" height="18" fill="#24344d" stroke="#5c9ff0"></rect>
+<rect x="210" y="345" width="22" height="18" fill="#24344d" stroke="#5c9ff0"></rect>
+<rect x="234" y="345" width="22" height="18" fill="#24344d" stroke="#5c9ff0"></rect>
+<text x="209" y="377" text-anchor="middle" fill="#c6c6c6" font-size="10">(4,4)</text>
+<rect x="264" y="345" width="22" height="18" fill="#24344d" stroke="#5c9ff0"></rect>
+<rect x="288" y="345" width="22" height="18" fill="#24344d" stroke="#5c9ff0"></rect>
+<text x="287" y="377" text-anchor="middle" fill="#c6c6c6" font-size="10">(5,4)</text>
+<rect x="318" y="345" width="22" height="18" fill="#343434" stroke="#6c6c6c"></rect>
+<rect x="342" y="345" width="22" height="18" fill="#343434" stroke="#6c6c6c"></rect>
+<rect x="366" y="345" width="22" height="18" fill="#343434" stroke="#6c6c6c"></rect>
+<text x="353" y="377" text-anchor="middle" fill="#c6c6c6" font-size="10">(6,4)</text>
+</svg>

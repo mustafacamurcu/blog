@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13" data-theme="dark"><style>text:not([fill]){fill:#f2f2f2}</style>
+<rect width="720" height="430" fill="#1f1f1f"></rect>
+<text x="20" y="28" fill="#f2f2f2" font-weight="bold">One spot, 1.25 food, each eater wants 0.5</text>
+<path d="M40 201 A24 24 0 0 1 40 249" fill="none" stroke="#4a4a4a" stroke-width="1"></path>
+<text x="61" y="237" fill="#a0a0a0" font-size="10" text-anchor="end">1</text>
+<path d="M40 177 A48 48 0 0 1 40 273" fill="none" stroke="#4a4a4a" stroke-width="1"></path>
+<text x="85" y="237" fill="#a0a0a0" font-size="10" text-anchor="end">2</text>
+<path d="M40 153 A72 72 0 0 1 40 297" fill="none" stroke="#4a4a4a" stroke-width="1"></path>
+<text x="109" y="237" fill="#a0a0a0" font-size="10" text-anchor="end">3</text>
+<path d="M40 129 A96 96 0 0 1 40 321" fill="none" stroke="#4a4a4a" stroke-width="1"></path>
+<text x="133" y="237" fill="#a0a0a0" font-size="10" text-anchor="end">4</text>
+<path d="M40 105 A120 120 0 0 1 40 345" fill="none" stroke="#4a4a4a" stroke-width="1"></path>
+<text x="157" y="237" fill="#a0a0a0" font-size="10" text-anchor="end">5</text>
+<path d="M40 81 A144 144 0 0 1 40 369" fill="none" stroke="#4a4a4a" stroke-width="1"></path>
+<text x="181" y="237" fill="#a0a0a0" font-size="10" text-anchor="end">6</text>
+<path d="M40 57 A168 168 0 0 1 40 393" fill="none" stroke="#4a4a4a" stroke-width="1"></path>
+<text x="205" y="237" fill="#a0a0a0" font-size="10" text-anchor="end">7</text>
+<path d="M40 33 A192 192 0 0 1 40 417" fill="none" stroke="#4a4a4a" stroke-width="1"></path>
+<text x="229" y="237" fill="#a0a0a0" font-size="10" text-anchor="end">8</text>
+<text x="40" y="430" fill="#a0a0a0" font-size="11">rings: 1 unit apart, one bin each</text>
+<circle cx="40" cy="225" r="9" fill="#48bb78"></circle>
+<line x1="40" y1="225" x2="63.1" y2="197.4" stroke="#5c9ff0" stroke-width="1" stroke-dasharray="3 3"></line>
+<circle cx="63.1" cy="197.4" r="8" fill="#5c9ff0"></circle>
+<text x="63.1" y="201.4" fill="#fff" font-size="11" text-anchor="middle">A</text>
+<line x1="40" y1="225" x2="102.9" y2="269.1" stroke="#e07b3c" stroke-width="1" stroke-dasharray="3 3"></line>
+<circle cx="102.9" cy="269.1" r="8" fill="#e07b3c"></circle>
+<text x="102.9" y="273.1" fill="#fff" font-size="11" text-anchor="middle">B</text>
+<line x1="40" y1="225" x2="125.8" y2="202.0" stroke="#4fb37e" stroke-width="1" stroke-dasharray="3 3"></line>
+<circle cx="125.8" cy="202.0" r="8" fill="#4fb37e"></circle>
+<text x="125.8" y="206.0" fill="#fff" font-size="11" text-anchor="middle">C</text>
+<line x1="40" y1="225" x2="130.0" y2="380.9" stroke="#a07ee6" stroke-width="1" stroke-dasharray="3 3"></line>
+<circle cx="130.0" cy="380.9" r="8" fill="#a07ee6"></circle>
+<text x="130.0" y="384.9" fill="#fff" font-size="11" text-anchor="middle">D</text>
+<text x="330" y="28" fill="#f2f2f2" font-weight="bold">Histogram: 8 counters, 2 per word</text>
+<rect x="330" y="60" width="40" height="34" rx="4" fill="#2a2a2a" stroke="#6c6c6c"></rect>
+<text x="350.0" y="82" text-anchor="middle" fill="#f2f2f2">0</text>
+<text x="350.0" y="110" text-anchor="middle" fill="#c6c6c6" font-size="11">bin 0</text>
+<rect x="374" y="60" width="40" height="34" rx="4" fill="#2a2a2a" stroke="#6c6c6c"></rect>
+<text x="394.0" y="82" text-anchor="middle" fill="#f2f2f2">1</text>
+<text x="394.0" y="110" text-anchor="middle" fill="#c6c6c6" font-size="11">bin 1</text>
+<rect x="418" y="60" width="40" height="34" rx="4" fill="#2a2a2a" stroke="#6c6c6c"></rect>
+<text x="438.0" y="82" text-anchor="middle" fill="#f2f2f2">0</text>
+<text x="438.0" y="110" text-anchor="middle" fill="#c6c6c6" font-size="11">bin 2</text>
+<rect x="462" y="60" width="40" height="34" rx="4" fill="#2a2a2a" stroke="#6c6c6c"></rect>
+<text x="482.0" y="82" text-anchor="middle" fill="#f2f2f2">2</text>
+<text x="482.0" y="110" text-anchor="middle" fill="#c6c6c6" font-size="11">bin 3</text>
+<rect x="506" y="60" width="40" height="34" rx="4" fill="#2a2a2a" stroke="#6c6c6c"></rect>
+<text x="526.0" y="82" text-anchor="middle" fill="#f2f2f2">0</text>
+<text x="526.0" y="110" text-anchor="middle" fill="#c6c6c6" font-size="11">bin 4</text>
+<rect x="550" y="60" width="40" height="34" rx="4" fill="#2a2a2a" stroke="#6c6c6c"></rect>
+<text x="570.0" y="82" text-anchor="middle" fill="#f2f2f2">0</text>
+<text x="570.0" y="110" text-anchor="middle" fill="#c6c6c6" font-size="11">bin 5</text>
+<rect x="594" y="60" width="40" height="34" rx="4" fill="#2a2a2a" stroke="#6c6c6c"></rect>
+<text x="614.0" y="82" text-anchor="middle" fill="#f2f2f2">0</text>
+<text x="614.0" y="110" text-anchor="middle" fill="#c6c6c6" font-size="11">bin 6</text>
+<rect x="638" y="60" width="40" height="34" rx="4" fill="#2a2a2a" stroke="#6c6c6c"></rect>
+<text x="658.0" y="82" text-anchor="middle" fill="#f2f2f2">1</text>
+<text x="658.0" y="110" text-anchor="middle" fill="#c6c6c6" font-size="11">bin 7</text>
+<path d="M330 54 v-5 H414 v5" fill="none" stroke="#a0a0a0"></path>
+<text x="372" y="45" text-anchor="middle" fill="#c6c6c6" font-size="11">word 0</text>
+<path d="M418 54 v-5 H502 v5" fill="none" stroke="#a0a0a0"></path>
+<text x="460" y="45" text-anchor="middle" fill="#c6c6c6" font-size="11">word 1</text>
+<path d="M506 54 v-5 H590 v5" fill="none" stroke="#a0a0a0"></path>
+<text x="548" y="45" text-anchor="middle" fill="#c6c6c6" font-size="11">word 2</text>
+<path d="M594 54 v-5 H678 v5" fill="none" stroke="#a0a0a0"></path>
+<text x="636" y="45" text-anchor="middle" fill="#c6c6c6" font-size="11">word 3</text>
+<text x="330" y="140" fill="#f2f2f2" font-size="12">Claim: atomicAdd(hist[spot][bin / 2], 1 &lt;&lt; (16 × (bin % 2)))</text>
+<text x="330" y="176" fill="#f2f2f2" font-weight="bold">Eat: food left for my bin, split equally</text>
+<circle cx="338" cy="202" r="8" fill="#5c9ff0"></circle>
+<text x="338" y="206" fill="#fff" font-size="11" text-anchor="middle">A</text>
+<text x="354" y="206" fill="#f2f2f2" font-size="12">bin 1, 0 ahead, 1 in bin: clamp(1.25 − 0 × 0.5, 0, 1 × 0.5) / 1 = <tspan font-weight="bold">0.5</tspan></text>
+<circle cx="338" cy="234" r="8" fill="#e07b3c"></circle>
+<text x="338" y="238" fill="#fff" font-size="11" text-anchor="middle">B</text>
+<text x="354" y="238" fill="#f2f2f2" font-size="12">bin 3, 1 ahead, 2 in bin: clamp(1.25 − 1 × 0.5, 0, 2 × 0.5) / 2 = <tspan font-weight="bold">0.375</tspan></text>
+<circle cx="338" cy="266" r="8" fill="#4fb37e"></circle>
+<text x="338" y="270" fill="#fff" font-size="11" text-anchor="middle">C</text>
+<text x="354" y="270" fill="#f2f2f2" font-size="12">bin 3, 1 ahead, 2 in bin: clamp(1.25 − 1 × 0.5, 0, 2 × 0.5) / 2 = <tspan font-weight="bold">0.375</tspan></text>
+<circle cx="338" cy="298" r="8" fill="#a07ee6"></circle>
+<text x="338" y="302" fill="#fff" font-size="11" text-anchor="middle">D</text>
+<text x="354" y="302" fill="#f2f2f2" font-size="12">bin 7, 3 ahead, 1 in bin: clamp(1.25 − 3 × 0.5, 0, 1 × 0.5) / 1 = <tspan font-weight="bold">0</tspan></text>
+</svg>

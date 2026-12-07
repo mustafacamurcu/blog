@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="12">
+<rect width="720" height="330" fill="#fff"></rect>
+<text x="20" y="24" font-size="13" fill="#333">think, µs per tick at 64,000 agents (spread), by hidden-layer width</text>
+<rect x="20" y="38" width="12" height="12" fill="#a0aec0"></rect><text x="38" y="49" fill="#333">f16 genes</text>
+<rect x="235" y="38" width="12" height="12" fill="#2b6cb0"></rect><text x="253" y="49" fill="#333">int8 genes</text>
+<line x1="60" y1="238.4" x2="700" y2="238.4" stroke="#edf2f7"></line>
+<text x="52" y="242.4" text-anchor="end" fill="#666">200</text>
+<line x1="60" y1="206.8" x2="700" y2="206.8" stroke="#edf2f7"></line>
+<text x="52" y="210.8" text-anchor="end" fill="#666">400</text>
+<line x1="60" y1="175.1" x2="700" y2="175.1" stroke="#edf2f7"></line>
+<text x="52" y="179.1" text-anchor="end" fill="#666">600</text>
+<line x1="60" y1="143.5" x2="700" y2="143.5" stroke="#edf2f7"></line>
+<text x="52" y="147.5" text-anchor="end" fill="#666">800</text>
+<line x1="60" y1="111.9" x2="700" y2="111.9" stroke="#edf2f7"></line>
+<text x="52" y="115.9" text-anchor="end" fill="#666">1000</text>
+<line x1="60" y1="80.3" x2="700" y2="80.3" stroke="#edf2f7"></line>
+<text x="52" y="84.3" text-anchor="end" fill="#666">1200</text>
+<line x1="60" y1="270.0" x2="700" y2="270.0" stroke="#a0aec0"></line>
+<rect x="96.7" y="221.9" width="64" height="48.1" fill="#a0aec0"></rect>
+<text x="128.7" y="216.9" text-anchor="middle" fill="#333">304</text>
+<rect x="166.7" y="239.2" width="64" height="30.8" fill="#2b6cb0"></rect>
+<text x="198.7" y="234.2" text-anchor="middle" fill="#333">195</text>
+<text x="166.7" y="290" text-anchor="middle" fill="#333">32 hidden</text>
+<text x="166.7" y="306" text-anchor="middle" fill="#888" font-size="11">153 genes per brain</text>
+<rect x="310.0" y="188.4" width="64" height="81.6" fill="#a0aec0"></rect>
+<text x="342.0" y="183.4" text-anchor="middle" fill="#333">516</text>
+<rect x="380.0" y="221.8" width="64" height="48.2" fill="#2b6cb0"></rect>
+<text x="412.0" y="216.8" text-anchor="middle" fill="#333">305</text>
+<text x="380.0" y="290" text-anchor="middle" fill="#333">64 hidden</text>
+<text x="380.0" y="306" text-anchor="middle" fill="#888" font-size="11">305 genes per brain</text>
+<rect x="523.3" y="91.4" width="64" height="178.6" fill="#a0aec0"></rect>
+<text x="555.3" y="86.4" text-anchor="middle" fill="#333">1129</text>
+<rect x="593.3" y="184.5" width="64" height="85.5" fill="#2b6cb0"></rect>
+<text x="625.3" y="179.5" text-anchor="middle" fill="#333">541</text>
+<text x="593.3" y="290" text-anchor="middle" fill="#333">128 hidden</text>
+<text x="593.3" y="306" text-anchor="middle" fill="#888" font-size="11">609 genes per brain</text>
+</svg>

@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13" data-theme="dark"><style>text:not([fill]){fill:#f2f2f2}</style>
+<rect width="720" height="420" fill="#1f1f1f"></rect>
+<text x="30" y="34" fill="#f2f2f2" font-weight="bold">Brain after brain, threads in agent order</text>
+<text x="30" y="50" fill="#cbcbcb" font-size="11">thread t reads gene 2 of its own brain: one gene per brain-sized stride</text>
+<rect x="30" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="43" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="56" y="60" width="12" height="16" fill="#4a5568" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="69" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="82" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="95" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="108" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="121" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="134" y="60" width="12" height="16" fill="#a07ee6" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="147" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="160" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="173" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="186" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="199" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="212" y="60" width="12" height="16" fill="#b83280" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="225" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="238" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="251" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="264" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="277" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="290" y="60" width="12" height="16" fill="#5c9ff0" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="303" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="316" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="329" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="342" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="355" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="368" y="60" width="12" height="16" fill="#e07b3c" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="381" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="394" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="407" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="420" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="433" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="446" y="60" width="12" height="16" fill="#975a16" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="459" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="472" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="485" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="498" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="511" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="524" y="60" width="12" height="16" fill="#4fb37e" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="537" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="550" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="563" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="576" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="589" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="602" y="60" width="12" height="16" fill="#2c7a7b" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="615" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="628" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="641" y="60" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<text x="30" y="89" fill="#c6c6c6" font-size="10">s0</text>
+<text x="108" y="89" fill="#c6c6c6" font-size="10">s1</text>
+<text x="186" y="89" fill="#c6c6c6" font-size="10">s2</text>
+<text x="264" y="89" fill="#c6c6c6" font-size="10">s3</text>
+<text x="342" y="89" fill="#c6c6c6" font-size="10">s4</text>
+<text x="420" y="89" fill="#c6c6c6" font-size="10">s5</text>
+<text x="498" y="89" fill="#c6c6c6" font-size="10">s6</text>
+<text x="576" y="89" fill="#c6c6c6" font-size="10">s7</text>
+<text x="664" y="72" fill="#f2f2f2" font-size="12">6 lines</text>
+<line x1="29.5" y1="57" x2="29.5" y2="79" stroke="#718096" stroke-width="1"></line>
+<line x1="133.5" y1="57" x2="133.5" y2="79" stroke="#718096" stroke-width="1"></line>
+<line x1="237.5" y1="57" x2="237.5" y2="79" stroke="#718096" stroke-width="1"></line>
+<line x1="341.5" y1="57" x2="341.5" y2="79" stroke="#718096" stroke-width="1"></line>
+<line x1="445.5" y1="57" x2="445.5" y2="79" stroke="#718096" stroke-width="1"></line>
+<line x1="549.5" y1="57" x2="549.5" y2="79" stroke="#718096" stroke-width="1"></line>
+<line x1="653.5" y1="57" x2="653.5" y2="79" stroke="#718096" stroke-width="1"></line>
+<text x="30" y="144" fill="#f2f2f2" font-weight="bold">Interleaved, threads in agent order</text>
+<text x="30" y="160" fill="#cbcbcb" font-size="11">gene 2 of every slot sits together, but thread t wants its own agent's slot, which is anywhere</text>
+<rect x="30" y="170" width="12" height="16" fill="#e07b3c" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="43" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="56" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="69" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="82" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="95" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="108" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="121" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="134" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="147" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="160" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="173" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="186" y="170" width="12" height="16" fill="#975a16" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="199" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="212" y="170" width="12" height="16" fill="#2c7a7b" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="225" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="238" y="170" width="12" height="16" fill="#a07ee6" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="251" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="264" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="277" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="290" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="303" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="316" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="329" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="342" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="355" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="368" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="381" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="394" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="407" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="420" y="170" width="12" height="16" fill="#4fb37e" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="433" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="446" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="459" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="472" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="485" y="170" width="12" height="16" fill="#b83280" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="498" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="511" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="524" y="170" width="12" height="16" fill="#5c9ff0" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="537" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="550" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="563" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="576" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="589" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="602" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="615" y="170" width="12" height="16" fill="#4a5568" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="628" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="641" y="170" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<text x="30" y="199" fill="#c6c6c6" font-size="10">gene 2 of slot 0</text>
+<text x="342" y="199" fill="#c6c6c6" font-size="10">slot 24</text>
+<text x="550" y="199" fill="#c6c6c6" font-size="10">slot 40</text>
+<text x="664" y="182" fill="#f2f2f2" font-size="12">6 lines</text>
+<line x1="29.5" y1="167" x2="29.5" y2="189" stroke="#718096" stroke-width="1"></line>
+<line x1="133.5" y1="167" x2="133.5" y2="189" stroke="#718096" stroke-width="1"></line>
+<line x1="237.5" y1="167" x2="237.5" y2="189" stroke="#718096" stroke-width="1"></line>
+<line x1="341.5" y1="167" x2="341.5" y2="189" stroke="#718096" stroke-width="1"></line>
+<line x1="445.5" y1="167" x2="445.5" y2="189" stroke="#718096" stroke-width="1"></line>
+<line x1="549.5" y1="167" x2="549.5" y2="189" stroke="#718096" stroke-width="1"></line>
+<line x1="653.5" y1="167" x2="653.5" y2="189" stroke="#718096" stroke-width="1"></line>
+<text x="30" y="254" fill="#f2f2f2" font-weight="bold">Interleaved, threads in slot order</text>
+<text x="30" y="270" fill="#cbcbcb" font-size="11">thread t handles slot 16 + t: gene 2 of 8 consecutive slots is one contiguous block</text>
+<rect x="30" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="43" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="56" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="69" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="82" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="95" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="108" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="121" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="134" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="147" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="160" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="173" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="186" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="199" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="212" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="225" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="238" y="280" width="12" height="16" fill="#5c9ff0" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="251" y="280" width="12" height="16" fill="#e07b3c" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="264" y="280" width="12" height="16" fill="#4fb37e" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="277" y="280" width="12" height="16" fill="#a07ee6" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="290" y="280" width="12" height="16" fill="#b83280" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="303" y="280" width="12" height="16" fill="#2c7a7b" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="316" y="280" width="12" height="16" fill="#975a16" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="329" y="280" width="12" height="16" fill="#4a5568" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="342" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="355" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="368" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="381" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="394" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="407" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="420" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="433" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="446" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="459" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="472" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="485" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="498" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="511" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="524" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="537" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="550" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="563" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="576" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="589" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="602" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="615" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="628" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<rect x="641" y="280" width="12" height="16" fill="#343434" stroke="#6c6c6c" stroke-width="0.6"></rect>
+<text x="30" y="309" fill="#c6c6c6" font-size="10">gene 2 of slot 0</text>
+<text x="238" y="309" fill="#c6c6c6" font-size="10">slot 16</text>
+<text x="550" y="309" fill="#c6c6c6" font-size="10">slot 40</text>
+<text x="664" y="292" fill="#f2f2f2" font-size="12">1 line</text>
+<line x1="29.5" y1="277" x2="29.5" y2="299" stroke="#718096" stroke-width="1"></line>
+<line x1="133.5" y1="277" x2="133.5" y2="299" stroke="#718096" stroke-width="1"></line>
+<line x1="237.5" y1="277" x2="237.5" y2="299" stroke="#718096" stroke-width="1"></line>
+<line x1="341.5" y1="277" x2="341.5" y2="299" stroke="#718096" stroke-width="1"></line>
+<line x1="445.5" y1="277" x2="445.5" y2="299" stroke="#718096" stroke-width="1"></line>
+<line x1="549.5" y1="277" x2="549.5" y2="299" stroke="#718096" stroke-width="1"></line>
+<line x1="653.5" y1="277" x2="653.5" y2="299" stroke="#718096" stroke-width="1"></line>
+<rect x="30" y="360" width="12" height="12" fill="#5c9ff0"></rect>
+<text x="47" y="370" fill="#f2f2f2" font-size="11">thread 0</text>
+<rect x="100" y="360" width="12" height="12" fill="#e07b3c"></rect>
+<text x="117" y="370" fill="#f2f2f2" font-size="11">thread 1</text>
+<rect x="170" y="360" width="12" height="12" fill="#4fb37e"></rect>
+<text x="187" y="370" fill="#f2f2f2" font-size="11">thread 2</text>
+<rect x="240" y="360" width="12" height="12" fill="#a07ee6"></rect>
+<text x="257" y="370" fill="#f2f2f2" font-size="11">thread 3</text>
+<rect x="310" y="360" width="12" height="12" fill="#b83280"></rect>
+<text x="327" y="370" fill="#f2f2f2" font-size="11">thread 4</text>
+<rect x="380" y="360" width="12" height="12" fill="#2c7a7b"></rect>
+<text x="397" y="370" fill="#f2f2f2" font-size="11">thread 5</text>
+<rect x="450" y="360" width="12" height="12" fill="#975a16"></rect>
+<text x="467" y="370" fill="#f2f2f2" font-size="11">thread 6</text>
+<rect x="520" y="360" width="12" height="12" fill="#4a5568"></rect>
+<text x="537" y="370" fill="#f2f2f2" font-size="11">thread 7</text>
+<text x="30" y="398" fill="#f2f2f2" font-size="12">Each cell is one 16-byte gene; dark lines mark 128-byte lines. A warp's load is as cheap as the number of lines it touches.</text>
+</svg>

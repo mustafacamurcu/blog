@@ -1,0 +1,17 @@
+title: Mustafa's kernel notes
+description: >-
+  Making GPUs faster, one kernel at a time.
+author: Mustafa Camurcu
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+permalink: /:year/:month/:day/:title/
+# If this repo is not <user>.github.io, set baseurl to "/<repo-name>".
+baseurl: "/blog"
+url: "https://mustafacamurcu.github.io"
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

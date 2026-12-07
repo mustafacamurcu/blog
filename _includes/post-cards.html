@@ -1,0 +1,23 @@
+{%- comment -%}
+  Grid of post cards. Usage: {% include post-cards.html limit=3 exclude=page.url %}
+  Each post sets `thumbnail:` (a path under the site) and `description:` in its front matter.
+{%- endcomment -%}
+{%- assign limit = include.limit | default: site.posts.size -%}
+{%- assign shown = 0 -%}
+<ul class="post-cards">
+  {%- for post in site.posts -%}
+  {%- if post.url == include.exclude -%}{%- continue -%}{%- endif -%}
+  {%- if shown >= limit -%}{%- break -%}{%- endif -%}
+  {%- assign shown = shown | plus: 1 -%}
+  <li class="post-card">
+    <a href="{{ post.url | relative_url }}">
+      <span class="post-card-thumb">
+        {%- if post.thumbnail -%}<img src="{{ post.thumbnail | relative_url }}" alt="" loading="lazy">{%- endif -%}
+      </span>
+      <h3>{{ post.title | escape }}</h3>
+      {%- if post.description -%}<p class="post-card-desc">{{ post.description | escape }}</p>{%- endif -%}
+      <time class="post-card-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" | upcase }}</time>
+    </a>
+  </li>
+  {%- endfor -%}
+</ul>

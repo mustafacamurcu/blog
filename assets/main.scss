@@ -1,0 +1,158 @@
+---
+---
+// Charcoal dark theme. minima 2.5 reads these variables (declared !default), so set them before the import.
+$background-color: #2b2b2b;
+$text-color:       #e6e6e6;
+$brand-color:      #9bd4e4;
+$grey-color:       #b3b3b3;
+$grey-color-light: #3d3d3d;
+$grey-color-dark:  #d0d0d0;
+$base-font-family: "Source Sans 3", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+$content-width:    1080px;
+
+@import "minima";
+
+$serif: "Crimson Pro", Georgia, "Times New Roman", serif;
+$mono: "JetBrains Mono", Consolas, Menlo, monospace;
+$card-bg: #1f1f1f;   // figure background, matches the recolored SVGs
+$line: #474747;
+
+html { color-scheme: dark; scroll-padding-top: 96px; }
+body { background: $background-color; color: $text-color; font-weight: 300; }
+h1, h2, h3, h4, strong { color: #fafafa; }
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.01em; }
+a { color: $brand-color; }
+a:hover { color: #c3e8f2; }
+
+// ---- Header: full width, sticky; logo on the left, links on the right (sizes follow the reference)
+.site-header { position: sticky; top: 0; z-index: 40; background: $background-color; border: 0; min-height: 0; }
+.header-bar { display: flex; align-items: center; justify-content: space-between; max-width: 1080px; margin: 0 auto; padding: 20px 30px; box-sizing: border-box; }
+.site-logo { display: flex; align-items: center; gap: 12px; color: #fafafa; font-weight: 700; font-size: 20px; letter-spacing: -0.01em; line-height: 36px; text-decoration: none; }
+.site-logo:hover { color: #fafafa; text-decoration: none; opacity: 0.85; }
+.site-logo img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
+.site-nav { position: static; float: none; display: flex; gap: 32px; line-height: normal; background: none; border: 0; text-align: left; }
+.site-nav a { color: #fafafa; font-size: 18px; font-weight: 400; text-decoration: none; text-underline-offset: 6px; transition: opacity 0.15s; }
+.site-nav a:hover { color: #fafafa; opacity: 0.7; }
+.site-nav a.active { color: $brand-color; text-decoration: underline; }
+@media (max-width: 600px) {
+  .header-bar { padding: 16px 20px; }
+  .site-logo { font-size: 16px; gap: 10px; }
+  .site-nav { gap: 22px; }
+  .site-nav a { font-size: 17px; }
+}
+
+.page-content { padding: 36px 0 72px; }
+.page-heading { font-size: 3.4rem; line-height: 1.1; margin: 10px 0 44px; }
+
+// ---- Blog grid: image on top, bold title, short description, date
+.post-cards { list-style: none; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 44px 30px; }
+.post-card a { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; }
+.post-card-thumb { display: block; aspect-ratio: 16 / 10; border: 1px solid $line; border-radius: 8px; background: $card-bg; overflow: hidden; }
+.post-card-thumb img { display: block; width: 100%; height: 100%; object-fit: contain; transition: transform 0.2s ease; }
+.post-card a:hover .post-card-thumb img { transform: scale(1.03); }
+.post-card a:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
+.post-card h3 { font-size: 1.3rem; line-height: 1.3; margin: 16px 0 8px; }
+.post-card-desc { flex: 1; margin: 0 0 16px; font-size: 0.95rem; color: #c4c4c4; }
+.post-card-date { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em; color: #bdbdbd; }
+
+// ---- Posts: sticky "On this page" on the left, reading column on the right
+.post-grid { display: grid; grid-template-columns: 220px minmax(0, 740px); gap: 64px; justify-content: center; }
+.post-grid:has(> .toc[hidden]) { grid-template-columns: minmax(0, 740px); }
+.toc { position: sticky; top: 100px; align-self: start; max-height: calc(100vh - 120px); overflow-y: auto; padding-top: 6px; }
+.toc h2 { font-size: 1.05rem; margin: 0 0 14px; }
+.toc ul { list-style: none; margin: 0; }
+.toc li { margin: 0 0 11px; line-height: 1.3; }
+.toc a { color: #d6d6d6; font-weight: 600; font-size: 0.95rem; text-decoration: none; }
+.toc a:hover { color: #fff; }
+.toc a.current { color: $brand-color; }
+@media (max-width: 1000px) {
+  .post-grid { grid-template-columns: minmax(0, 740px); }
+  .toc { display: none !important; }
+}
+
+.post-header { margin-bottom: 28px; }
+.post-title { font-size: 3rem; line-height: 1.25; margin-bottom: 10px; }
+.post-meta { font-size: 0.9rem; color: $grey-color; }
+@media (max-width: 600px) { .post-title, .page-heading { font-size: 2.2rem; } }
+
+// Reading text in serif; headings, captions, tables and UI stay sans
+.post-content p, .post-content li, .post-content blockquote, .about-intro p {
+  font-family: $serif; font-size: 1.25rem; line-height: 1.5; font-weight: 300; color: #dedede;
+}
+.post-content h2 { font-size: 2.25rem; line-height: 1.25; margin-top: 1.6em; }
+.post-content h3 { font-size: 1.875rem; font-weight: 600; margin-top: 1.4em; }
+.post-content a, .about-intro a { color: #fff; font-weight: 500; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, 0.45); text-underline-offset: 3px; }
+.post-content a:hover, .about-intro a:hover { text-decoration-color: $brand-color; }
+.post-content strong { font-weight: 600; }
+
+code, pre { font-family: $mono; }
+code { font-size: 0.82em; background: #3a3a3a; border: 0; border-radius: 4px; padding: 1px 5px; color: #f2f2f2; }
+pre { background: #232323; border: 1px solid $line; border-radius: 8px; padding: 14px 16px; }
+pre > code { background: none; padding: 0; font-size: 0.85rem; }
+
+table { display: block; overflow-x: auto; font-size: 0.95rem; color: $text-color; border-color: $line; }
+table th { background-color: #363636; border-color: $line; }
+table td { border-color: $line; }
+table tr:nth-child(even) { background-color: #303030; }
+
+blockquote { color: $grey-color; border-left-color: #555; }
+
+figure { margin: 1.8em 0; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid $line; border-radius: 8px; background: $card-bg; }
+figcaption { font-size: 0.9rem; color: #bdbdbd; margin-top: 0.5em; }
+
+details { margin: 1.6em 0; padding: 0.7em 1em; border: 1px solid $line; border-radius: 8px; background: #262626; }
+summary { cursor: pointer; color: $brand-color; font-weight: 600; }
+
+// ---- Plain pages (About): one centered reading column
+.page-column { max-width: 760px; margin: 0 auto; }
+.about-intro { display: flex; gap: 28px; align-items: flex-start; }
+.about-intro > div { flex: 1; min-width: 0; }
+.about-intro p:first-child { margin-top: 0; }
+.about-photo { flex: none; width: 160px; height: 160px; border-radius: 50%; object-fit: cover; border: 2px solid #555; }
+.about-recent { margin-top: 2.2em; }
+.page-column .post-cards { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 36px 24px; }
+@media (max-width: 600px) {
+  .about-intro { flex-direction: column; align-items: center; text-align: center; }
+  .about-photo { width: 128px; height: 128px; }
+}
+
+// ---- Footer: full width, logo + icons on the left, "Links" on the right, name line below
+.site-footer { border-top: 0; padding: 0 0 28px; }
+// divider spans the content column, not the window
+.footer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; width: calc(100% - 60px); max-width: 1020px; margin: 0 auto; padding: 64px 0 40px; border-top: 2px solid rgba(250, 250, 250, 0.5); box-sizing: border-box; }
+.footer-left { display: flex; align-items: center; gap: 24px; }
+.footer-logo img { display: block; width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
+.footer-icons { display: flex; flex-wrap: wrap; gap: 16px; }
+.footer-icons a { display: block; color: #fafafa; transition: opacity 0.15s; }
+.footer-icons a:hover { color: #fafafa; opacity: 0.7; }
+.footer-icons .svg-icon { display: block; width: 24px; height: 24px; fill: currentColor; padding: 0; }
+.footer-links h3 { font-size: 24px; font-weight: 600; margin: 0; }
+.footer-link-row { display: flex; flex-wrap: wrap; gap: 24px; justify-content: flex-end; }
+.footer-link-row a { color: #fafafa; font-size: 18px; font-weight: 400; margin: 0; transition: opacity 0.15s; }
+.footer-link-row a:hover { color: #fafafa; opacity: 0.7; text-decoration: none; }
+.footer-line { margin: 0; padding: 0 48px; font-size: 0.9em; color: $grey-color; text-align: center; }
+.footer-line a { color: $brand-color; }
+@media (max-width: 600px) {
+  .footer-grid { grid-template-columns: 1fr; gap: 32px; width: calc(100% - 40px); padding: 44px 0 32px; }
+  .footer-line { padding: 0 20px; }
+  .footer-link-row { justify-content: flex-start; }
+}
+
+// ---- "On this page": nested h3s, appendix below a divider (like the reference)
+.toc ul ul { margin: 8px 0 0 14px; }
+.toc ul ul li { margin-bottom: 8px; }
+.toc ul ul a { font-weight: 400; font-size: 0.9rem; color: #c4c4c4; }
+.toc .toc-appendix { margin-top: 14px; padding-top: 14px; border-top: 1px solid #4a4a4a; opacity: 0.75; }
+
+// ---- Appendix: a visible closing section, set off by a rule and quieter heading
+.post-content h2.appendix-start { margin-top: 80px; padding-top: 40px; border-top: 1px solid #4a4a4a; font-size: 1.7rem; color: #bdbdbd; }
+
+// Cards placed inside a page's content (About) keep the card look, not the reading-text styles
+.post-content .post-card a { color: inherit; font-weight: inherit; text-decoration: none; }
+.post-content .post-card h3 { font-size: 1.2rem; line-height: 1.3; margin: 14px 0 8px; }
+.post-content .post-card-desc { font-family: $base-font-family; font-size: 0.95rem; font-weight: 300; line-height: 1.5; color: #c4c4c4; }
+
+// ---- "Recent posts" under every post (the current post is left out)
+.recent-posts { max-width: 1024px; margin: 96px auto 0; padding-top: 40px; border-top: 1px solid #4a4a4a; }
+.recent-posts h2 { font-size: 1.7rem; margin-bottom: 28px; }

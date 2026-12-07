@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="12" data-theme="dark"><style>text:not([fill]){fill:#f2f2f2}</style>
+<rect width="720" height="400" fill="#1f1f1f"></rect>
+<text x="80" y="22" font-size="13" fill="#f2f2f2">Sense kernel, µs per tick (log scale): grid vs all pairs</text>
+<line x1="80" y1="340.0" x2="550" y2="340.0" stroke="#5a5a5a" stroke-width="0.8"></line>
+<text x="72" y="344.0" text-anchor="end" fill="#f2f2f2">10</text>
+<line x1="80" y1="240.0" x2="550" y2="240.0" stroke="#5a5a5a" stroke-width="0.8"></line>
+<text x="72" y="244.0" text-anchor="end" fill="#f2f2f2">100</text>
+<line x1="80" y1="139.99999999999997" x2="550" y2="139.99999999999997" stroke="#5a5a5a" stroke-width="0.8"></line>
+<text x="72" y="143.99999999999997" text-anchor="end" fill="#f2f2f2">1,000</text>
+<line x1="80" y1="40.0" x2="550" y2="40.0" stroke="#5a5a5a" stroke-width="0.8"></line>
+<text x="72" y="44.0" text-anchor="end" fill="#f2f2f2">10,000</text>
+<text x="80.0" y="358" text-anchor="middle" fill="#f2f2f2">1k</text>
+<text x="315.0" y="358" text-anchor="middle" fill="#f2f2f2">4k</text>
+<text x="550.0" y="358" text-anchor="middle" fill="#f2f2f2">16k</text>
+<text x="315.0" y="378" text-anchor="middle" fill="#f2f2f2">agents</text>
+<polyline points="80.0,162.5 315.0,126.7 550.0,74.7" fill="none" stroke="#5c9ff0" stroke-width="2" stroke-dasharray="5 4"></polyline>
+<circle cx="80.0" cy="162.5" r="3" fill="#5c9ff0"></circle>
+<circle cx="315.0" cy="126.7" r="3" fill="#5c9ff0"></circle>
+<circle cx="550.0" cy="74.7" r="3" fill="#5c9ff0"></circle>
+<polyline points="80.0,162.9 315.0,127.1 550.0,74.3" fill="none" stroke="#4fb37e" stroke-width="2" stroke-dasharray="5 4"></polyline>
+<circle cx="80.0" cy="162.9" r="3" fill="#4fb37e"></circle>
+<circle cx="315.0" cy="127.1" r="3" fill="#4fb37e"></circle>
+<circle cx="550.0" cy="74.3" r="3" fill="#4fb37e"></circle>
+<polyline points="80.0,143.8 315.0,116.4 550.0,68.5" fill="none" stroke="#e07b3c" stroke-width="2" stroke-dasharray="5 4"></polyline>
+<circle cx="80.0" cy="143.8" r="3" fill="#e07b3c"></circle>
+<circle cx="315.0" cy="116.4" r="3" fill="#e07b3c"></circle>
+<circle cx="550.0" cy="68.5" r="3" fill="#e07b3c"></circle>
+<polyline points="80.0,264.2 315.0,250.3 550.0,212.0" fill="none" stroke="#5c9ff0" stroke-width="2"></polyline>
+<circle cx="80.0" cy="264.2" r="3" fill="#5c9ff0"></circle>
+<circle cx="315.0" cy="250.3" r="3" fill="#5c9ff0"></circle>
+<circle cx="550.0" cy="212.0" r="3" fill="#5c9ff0"></circle>
+<polyline points="80.0,264.2 315.0,253.2 550.0,212.3" fill="none" stroke="#4fb37e" stroke-width="2"></polyline>
+<circle cx="80.0" cy="264.2" r="3" fill="#4fb37e"></circle>
+<circle cx="315.0" cy="253.2" r="3" fill="#4fb37e"></circle>
+<circle cx="550.0" cy="212.3" r="3" fill="#4fb37e"></circle>
+<polyline points="80.0,138.9 315.0,124.4 550.0,73.5" fill="none" stroke="#e07b3c" stroke-width="2"></polyline>
+<circle cx="80.0" cy="138.9" r="3" fill="#e07b3c"></circle>
+<circle cx="315.0" cy="124.4" r="3" fill="#e07b3c"></circle>
+<circle cx="550.0" cy="73.5" r="3" fill="#e07b3c"></circle>
+<text x="558" y="72.5" fill="#e07b3c">contested, all pairs</text>
+<text x="558" y="86.5" fill="#e07b3c">contested, grid</text>
+<text x="558" y="100.5" fill="#4fb37e">crowd, all pairs</text>
+<text x="558" y="114.5" fill="#5c9ff0">spread, all pairs</text>
+<text x="558" y="216.0" fill="#5c9ff0">spread, grid</text>
+<text x="558" y="230.0" fill="#4fb37e">crowd, grid</text>
+</svg>

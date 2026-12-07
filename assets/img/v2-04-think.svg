@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 274" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="12" data-theme="dark"><style>text:not([fill]){fill:#f2f2f2}</style>
+<rect width="720" height="274" fill="#1f1f1f"></rect>
+<text x="20" y="24" font-size="13" fill="#f2f2f2">think, µs per tick at 16,000 agents (spread), 16 hidden neurons unless noted</text>
+<text x="280" y="61" text-anchor="end" fill="#f2f2f2">scalar, brain after brain, agent order</text>
+<rect x="290" y="46" width="360.0" height="22" rx="3" fill="#a0aec0"></rect>
+<text x="656.0" y="61" fill="#f2f2f2">818</text>
+<text x="280" y="95" text-anchor="end" fill="#f2f2f2">vec4 genes</text>
+<rect x="290" y="80" width="91.5" height="22" rx="3" fill="#90cdf4"></rect>
+<text x="387.5" y="95" fill="#f2f2f2">208</text>
+<text x="280" y="129" text-anchor="end" fill="#f2f2f2">vec4, interleaved, agent order</text>
+<rect x="290" y="114" width="108.6" height="22" rx="3" fill="#feb2b2"></rect>
+<text x="404.6" y="129" fill="#f2f2f2">247</text>
+<text x="280" y="163" text-anchor="end" fill="#f2f2f2">vec4, interleaved, slot order</text>
+<rect x="290" y="148" width="36.0" height="22" rx="3" fill="#4299e1"></rect>
+<text x="332.0" y="163" fill="#f2f2f2">82</text>
+<text x="280" y="197" text-anchor="end" fill="#f2f2f2">+ f16 genes</text>
+<rect x="290" y="182" width="23.4" height="22" rx="3" fill="#5c9ff0"></rect>
+<text x="319.4" y="197" fill="#f2f2f2">53</text>
+<text x="280" y="231" text-anchor="end" fill="#f2f2f2">32 hidden neurons, f16</text>
+<rect x="290" y="216" width="33.8" height="22" rx="3" fill="#4fb37e"></rect>
+<text x="329.8" y="231" fill="#f2f2f2">77</text>
+</svg>

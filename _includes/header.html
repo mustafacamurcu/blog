@@ -1,0 +1,12 @@
+{%- assign on_about = false -%}{%- if page.url == "/about/" -%}{%- assign on_about = true -%}{%- endif -%}
+<header class="site-header" role="banner">
+  <div class="header-bar">
+    <a class="site-logo" rel="author" href="{{ "/" | relative_url }}">
+      <span>{{ site.title | escape }}</span>
+    </a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="{{ "/" | relative_url }}"{% unless on_about %} class="active"{% endunless %}>Blog</a>
+      <a href="{{ "/about/" | relative_url }}"{% if on_about %} class="active"{% endif %}>About</a>
+    </nav>
+  </div>
+</header>

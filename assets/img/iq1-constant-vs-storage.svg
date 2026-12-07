@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="12" data-theme="dark"><style>text:not([fill]){fill:#f2f2f2}</style>
+  <rect width="760" height="430" fill="#1f1f1f"></rect>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#cbcbcb"></path></marker>
+  </defs>
+
+  <!-- BEFORE -->
+  <text x="20" y="28" font-size="14" font-weight="bold" fill="#e07b3c">Before: each workgroup copies the table from a constant array</text>
+  <text x="20" y="48" fill="#f2f2f2">32 lanes each read a different table index. The constant cache serves one address at a time,</text>
+  <text x="20" y="64" fill="#f2f2f2">so the reads are serialized (“LDC divergence”). IQ1 does this 96 times per lane, in every workgroup.</text>
+
+  <!-- lanes -->
+  <g transform="translate(20,82)">
+    <text x="0" y="12" fill="#f2f2f2">lanes</text>
+    <g fill="#3a3a3a" stroke="#8a8a8a">
+      <rect x="50" y="0" width="14" height="16"></rect><rect x="66" y="0" width="14" height="16"></rect><rect x="82" y="0" width="14" height="16"></rect><rect x="98" y="0" width="14" height="16"></rect>
+      <rect x="114" y="0" width="14" height="16"></rect><rect x="130" y="0" width="14" height="16"></rect><rect x="146" y="0" width="14" height="16"></rect><rect x="162" y="0" width="14" height="16"></rect>
+    </g>
+    <text x="182" y="12" fill="#cbcbcb">… ×32</text>
+    <!-- arrows to constant cache -->
+    <g stroke="#e07b3c" stroke-width="1.2" marker-end="url(#a)">
+      <line x1="57" y1="17" x2="300" y2="58"></line><line x1="73" y1="17" x2="300" y2="64"></line><line x1="89" y1="17" x2="300" y2="70"></line>
+      <line x1="105" y1="17" x2="300" y2="76"></line><line x1="121" y1="17" x2="300" y2="82"></line>
+    </g>
+    <rect x="302" y="46" width="130" height="50" rx="6" fill="#4a3626" stroke="#e07b3c"></rect>
+    <text x="367" y="67" text-anchor="middle" fill="#f2f2f2">constant cache</text>
+    <text x="367" y="84" text-anchor="middle" fill="#cbcbcb" font-size="11">1 address / step</text>
+    <!-- serialized staircase -->
+    <g transform="translate(470,30)">
+      <text x="0" y="0" fill="#f2f2f2">issue timeline</text>
+      <g fill="#e07b3c"><rect x="0" y="10" width="20" height="6"></rect><rect x="20" y="18" width="20" height="6"></rect><rect x="40" y="26" width="20" height="6"></rect><rect x="60" y="34" width="20" height="6"></rect><rect x="80" y="42" width="20" height="6"></rect><rect x="100" y="50" width="20" height="6"></rect><rect x="120" y="58" width="20" height="6"></rect><rect x="140" y="66" width="20" height="6"></rect></g>
+      <text x="168" y="72" fill="#cbcbcb">… 32 steps</text>
+    </g>
+  </g>
+
+  <!-- workgroup timeline before -->
+  <g transform="translate(20,200)">
+    <text x="0" y="12" fill="#f2f2f2">one workgroup</text>
+    <rect x="110" y="0" width="420" height="18" fill="#e07b3c"></rect>
+    <text x="320" y="13" text-anchor="middle" fill="#fff">copy 12 KB table → shared memory</text>
+    <rect x="530" y="0" width="6" height="18" fill="#cbcbcb"></rect>
+    <rect x="536" y="0" width="80" height="18" fill="#5c9ff0"></rect>
+    <text x="576" y="13" text-anchor="middle" fill="#fff">dot products</text>
+    <text x="622" y="13" fill="#cbcbcb">copy ≈ 207 of 249 µs</text>
+  </g>
+
+  <line x1="20" y1="238" x2="740" y2="238" stroke="#5a5a5a"></line>
+
+  <!-- AFTER -->
+  <text x="20" y="266" font-size="14" font-weight="bold" fill="#5c9ff0">After: copy from a storage buffer uploaded once per device</text>
+  <text x="20" y="286" fill="#f2f2f2">Lanes read consecutive addresses, so 32 reads merge into one memory transaction (coalesced),</text>
+  <text x="20" y="302" fill="#f2f2f2">and the 29 KB buffer stays cached. Lookups still go through shared memory, as before.</text>
+
+  <g transform="translate(20,318)">
+    <text x="0" y="12" fill="#f2f2f2">lanes</text>
+    <g fill="#3a3a3a" stroke="#8a8a8a">
+      <rect x="50" y="0" width="14" height="16"></rect><rect x="66" y="0" width="14" height="16"></rect><rect x="82" y="0" width="14" height="16"></rect><rect x="98" y="0" width="14" height="16"></rect>
+      <rect x="114" y="0" width="14" height="16"></rect><rect x="130" y="0" width="14" height="16"></rect><rect x="146" y="0" width="14" height="16"></rect><rect x="162" y="0" width="14" height="16"></rect>
+    </g>
+    <text x="182" y="12" fill="#cbcbcb">… ×32</text>
+    <path d="M57,17 C57,40 300,40 300,40" fill="none" stroke="#5c9ff0" stroke-width="1.2"></path>
+    <path d="M169,17 C169,40 300,40 300,40" fill="none" stroke="#5c9ff0" stroke-width="1.2"></path>
+    <line x1="300" y1="40" x2="300" y2="41" stroke="#5c9ff0" marker-end="url(#a)"></line>
+    <rect x="302" y="22" width="130" height="38" rx="6" fill="#24344d" stroke="#5c9ff0"></rect>
+    <text x="367" y="45" text-anchor="middle" fill="#f2f2f2">1 transaction</text>
+  </g>
+  <g transform="translate(20,392)">
+    <text x="0" y="12" fill="#f2f2f2">one workgroup</text>
+    <rect x="110" y="0" width="14" height="18" fill="#5c9ff0" opacity="0.55"></rect>
+    <rect x="124" y="0" width="6" height="18" fill="#cbcbcb"></rect>
+    <rect x="130" y="0" width="80" height="18" fill="#5c9ff0"></rect>
+    <text x="170" y="13" text-anchor="middle" fill="#fff">dot products</text>
+    <text x="218" y="13" fill="#cbcbcb">copy shrinks to a few µs; same compute</text>
+  </g>
+</svg>

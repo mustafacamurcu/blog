@@ -4,6 +4,7 @@ title: "Doubling IQ1 token generation speed in llama.cpp's Vulkan backend"
 date: 2026-11-21 12:00:00 +0000
 description: "Why IQ1 token generation on llama.cpp's Vulkan backend ran at half of CUDA's speed, and the fix."
 thumbnail: /assets/img/iq1-isolation.svg
+image: /assets/img/og/iq1-isolation.png
 ---
 
 *llama.cpp Vulkan backend, RTX 3060. Fix merged in [PR #32915](https://github.com/ggml-org/llama.cpp/pull/32915).*

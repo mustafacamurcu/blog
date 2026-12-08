@@ -4,6 +4,7 @@ title: "Stream Compaction with a Prefix Scan"
 date: 2025-12-14 12:00:00 +0000
 description: "Stream compaction with a Blelloch prefix scan replaces a one-thread loop and runs 230× faster at 16,000 agents, with a free list that needs no atomics."
 thumbnail: /assets/img/v2-01-post-01-contested.png
+image: /assets/img/v2-01-post-01-contested.png
 ---
 
 *stream compaction · exclusive prefix scan (Blelloch) · multi-level scan · atomic races · indirect dispatch · GPU-resident state · timestamp queries*

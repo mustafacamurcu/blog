@@ -4,6 +4,7 @@ title: "One Word Read 16,000 Times"
 date: 2026-05-17 12:00:00 +0000
 description: "Every thread did an atomic load of the same word. Loading it once per workgroup gives 22% more ticks per second."
 thumbnail: /assets/img/v2-06-state.svg
+image: /assets/img/og/v2-06-state.png
 ---
 
 *same-address atomics · atomic serialization · workgroup-memory broadcast · launch overhead · per-kernel scaling*

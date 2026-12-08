@@ -4,6 +4,7 @@ title: "Closest First with a Distance Histogram"
 date: 2026-02-15 12:00:00 +0000
 description: "Ranking claimants with a per-spot distance histogram instead of an exact count. Closest first and deterministic, in 21 µs instead of 4.8 ms."
 thumbnail: /assets/img/v2-03-histogram.svg
+image: /assets/img/og/v2-03-histogram.png
 ---
 
 *atomic histogram · packed 16-bit counters · rank without sorting · read pass then write pass · compare-and-swap · determinism*

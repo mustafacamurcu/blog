@@ -4,6 +4,7 @@ title: "Brains Are a Memory Problem"
 date: 2026-03-15 12:00:00 +0000
 description: "The brain kernel was memory-bound at 6% of bandwidth. Vector loads, interleaved weights, slot-ordered threads and f16 storage make it 15× faster."
 thumbnail: /assets/img/v2-04-layout.svg
+image: /assets/img/og/v2-04-layout.png
 ---
 
 *arithmetic intensity · memory-bound kernels · vectorized loads · structure of arrays · coalescing · thread-to-data mapping · f16 storage*

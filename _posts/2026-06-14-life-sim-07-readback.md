@@ -4,6 +4,7 @@ title: "Reading Back Without Stalling"
 date: 2026-06-14 12:00:00 +0000
 description: "Live stats from the GPU every frame. Waiting for the readback halves the tick rate, and a ring of staging buffers keeps it."
 thumbnail: /assets/img/v2-07-readback.svg
+image: /assets/img/og/v2-07-readback.png
 ---
 
 *GPU readback · mapAsync · staging buffer ring · CPU-GPU pipelining · fixed-point reduction · packed atomicMax · same-address atomics*

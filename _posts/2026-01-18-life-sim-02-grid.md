@@ -4,6 +4,7 @@ title: "Uniform Grid with a Counting Sort"
 date: 2026-01-18 12:00:00 +0000
 description: "A counting sort builds a uniform grid every tick, so the neighbor search reads only nearby cells. Sensing is 24× faster at 16,000 agents."
 thumbnail: /assets/img/v2-02-countsort.svg
+image: /assets/img/og/v2-02-countsort.png
 ---
 
 *uniform grid · counting sort · atomic rank · single-workgroup scan · contiguous neighbor ranges · warp divergence*

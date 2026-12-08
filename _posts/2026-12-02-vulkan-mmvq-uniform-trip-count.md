@@ -4,6 +4,7 @@ title: "How uneven loop counts split warps in llama.cpp's Vulkan mat-vec kernel"
 date: 2026-12-02 12:00:00 +0000
 description: "Why some quant types ran up to 2.4× slower than CUDA in mat-vec, and a uniform loop count that fixes it."
 thumbnail: /assets/img/mmvq-subgroup-split.svg
+image: /assets/img/og/mmvq-subgroup-split.png
 ---
 
 *llama.cpp Vulkan backend, RTX 3060. Follow-up to [the IQ1 grid-table fix]({{ site.baseurl }}{% post_url 2026-11-21-vulkan-iq1-grid-tables %}). Open as [PR #33488](https://github.com/ggml-org/llama.cpp/pull/33488).*

@@ -4,6 +4,7 @@ title: "Neighbor Search in Grid Order"
 date: 2026-04-19 12:00:00 +0000
 description: "Running the neighbor search in grid order removes warp divergence, and reading rows of cells as ranges does the rest. Sensing is 3.9× faster in the contested case."
 thumbnail: /assets/img/v2-05-order.svg
+image: /assets/img/og/v2-05-order.png
 ---
 
 *warp divergence · thread-to-data mapping · sorted iteration order · range merging · uniform control flow*

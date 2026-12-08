@@ -4,6 +4,7 @@ title: "40 Times Faster"
 date: 2026-09-13 12:00:00 +0000
 description: "How a WebGPU life sim got 38× faster, and the techniques behind each step."
 thumbnail: /assets/img/v2-10-staircase.svg
+image: /assets/img/og/v2-10-staircase.png
 ---
 
 *prefix scan · counting sort · histograms · memory coalescing · warp divergence · same-address atomics · async readback · quantization*

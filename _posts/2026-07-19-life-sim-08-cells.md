@@ -4,6 +4,7 @@ title: "Choosing the Cell Size"
 date: 2026-07-19 12:00:00 +0000
 description: "Sweeping the grid cell size, with a multi-level scan for up to 262,144 cells. 8-unit cells are 1.75× faster in the contested case at 64,000 agents."
 thumbnail: /assets/img/v2-08-cells.svg
+image: /assets/img/og/v2-08-cells.png
 ---
 
 *uniform grid tuning · search radius in cells · multi-level scan · reduce-then-scan · parameter sweeps*
